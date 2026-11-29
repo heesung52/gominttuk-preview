@@ -322,5 +322,32 @@
       "18:00-05:00",
       "18:00-05:00"
     ]
+  },
+  {
+    "id": "p030",
+    "name": "야키토리동작 세종나성점",
+    "kind": "술",
+    "genre": "포차·주점",
+    "benefit": "감자튀김",
+    "benefitPhoto": "photos/yakitori-dongjak-fries.jpg",
+    "storePhoto": "photos/yakitori-dongjak-store.jpg",
+    "cond": "5만 원 이상 주문 시",
+    "intro": "수제요리 전문 이자카야",
+    "tel": "",
+    "building": "나릿재마을 5단지",
+    "floor": "1층 147·148호",
+    "addr": "",
+    "lat": 36.491743,
+    "lng": 127.257498,
+    "sample": false,
+    "hours": [
+      "17:00-01:00",
+      "17:00-01:00",
+      "17:00-01:00",
+      "17:00-01:00",
+      "17:00-01:00",
+      "17:00-01:00",
+      "17:00-01:00"
+    ]
   }
 ]
