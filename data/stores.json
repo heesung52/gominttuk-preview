@@ -376,5 +376,32 @@
       "18:00-04:00",
       "18:00-04:00"
     ]
+  },
+  {
+    "id": "p032",
+    "name": "지금보고싶다 세종나성점",
+    "kind": "술",
+    "genre": "포차·주점",
+    "benefit": "튀김쥐포",
+    "benefitPhoto": "photos/jigeum-bogosipda-twigim-jwipo.jpg",
+    "storePhoto": "photos/jigeum-bogosipda-store.jpg",
+    "cond": "5만 원 이상 주문 시",
+    "intro": "감성주점 · 소주 · 맥주",
+    "tel": "",
+    "building": "스타타워",
+    "floor": "2층 208호",
+    "addr": "",
+    "lat": 36.490102,
+    "lng": 127.257749,
+    "sample": false,
+    "hours": [
+      "18:00-03:00",
+      "18:00-03:00",
+      "18:00-03:00",
+      "18:00-03:00",
+      "18:00-03:00",
+      "18:00-03:00",
+      "18:00-03:00"
+    ]
   }
 ]
