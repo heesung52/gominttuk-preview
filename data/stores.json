@@ -430,5 +430,32 @@
       "17:40-02:00",
       "17:40-02:00"
     ]
+  },
+  {
+    "id": "p034",
+    "name": "정성육회 세종점",
+    "kind": "술",
+    "genre": "날것",
+    "benefit": "파인애플 샤베트",
+    "benefitPhoto": "photos/jeongseong-pineapple-sherbet.jpg",
+    "storePhoto": "photos/jeongseong-store.jpg",
+    "cond": "5만 원 이상 주문 시",
+    "intro": "육회 전문점",
+    "tel": "",
+    "building": "제이빌딩",
+    "floor": "1층 110·111호",
+    "addr": "",
+    "lat": 36.491038,
+    "lng": 127.258188,
+    "sample": false,
+    "hours": [
+      "17:00-24:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00"
+    ]
   }
 ]
