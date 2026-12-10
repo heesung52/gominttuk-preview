@@ -457,5 +457,23 @@
       "17:00-02:00",
       "17:00-02:00"
     ]
+  },
+  {
+    "id": "p035",
+    "name": "맨발의 청춘",
+    "kind": "술",
+    "genre": "포차·주점",
+    "benefit": "화끈돼지껍데기",
+    "benefitPhoto": "",
+    "storePhoto": "photos/maenbal-store.jpg",
+    "cond": "첫 방문 시",
+    "intro": "옛날 감성 포차 · 소주 · 생맥주",
+    "tel": "044-868-0999",
+    "building": "조이타워",
+    "floor": "1층 111호",
+    "addr": "",
+    "lat": 36.490182,
+    "lng": 127.258308,
+    "sample": false
   }
 ]
