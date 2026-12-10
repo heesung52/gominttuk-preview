@@ -475,5 +475,32 @@
     "lat": 36.490182,
     "lng": 127.258308,
     "sample": false
+  },
+  {
+    "id": "p036",
+    "name": "심테판야끼",
+    "kind": "술",
+    "genre": "포차·주점",
+    "benefit": "명란치즈 계란말이",
+    "benefitPhoto": "photos/sim-teppanyaki-myeongran-cheese-gyeranmari.jpg",
+    "storePhoto": "photos/sim-teppanyaki-store.jpg",
+    "cond": "5만 원 이상 주문 시",
+    "intro": "테판야끼 이자카야",
+    "tel": "",
+    "building": "메가타워2",
+    "floor": "1층 101·102호",
+    "addr": "",
+    "lat": 36.491003,
+    "lng": 127.257618,
+    "sample": false,
+    "hours": [
+      "15:00-24:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00",
+      "17:00-02:00"
+    ]
   }
 ]
